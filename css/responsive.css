@@ -1,0 +1,32 @@
+@media (min-width: 768px) {
+  :root {
+    --container-padding: var(--spacing-24);
+    --section-padding: var(--spacing-64);
+    --grid-gap: var(--spacing-24);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --container-padding: var(--spacing-40);
+    --section-padding: var(--spacing-80);
+    --header-height: 80px;
+    --font-size-logo: 2rem;
+    --font-size-hero: 3.5rem;
+    --font-size-page-title: 2.5rem;
+    --font-size-section-title: 2rem;
+    --font-size-subheading: 1.5rem;
+  }
+
+  .header__nav {
+    display: block;
+  }
+
+  .header__menu-toggle {
+    display: none;
+  }
+}
+
+
+
+
