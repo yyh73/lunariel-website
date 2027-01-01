@@ -4,6 +4,18 @@
     --section-padding: var(--spacing-64);
     --grid-gap: var(--spacing-24);
   }
+
+  .footer__inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer__nav-list {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+
+  .footer__bottom {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 1024px) {
